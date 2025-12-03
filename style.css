@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #c2185b;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ff6090;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1519741497674-611481863552')
+                no-repeat center/cover;
+    padding: 80px;
+    color: white;
+    text-align: center;
+}
+
+.services {
+    padding: 30px;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    display: inline-block;
+    padding: 20px;
+    margin: 10px;
+    width: 230px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
